@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97",
+    "Game2": "4.1.1.97"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "062c90a1-2563-8c19-9a66-6c24cf318a64",
+    "Name": "HaxVR_GroupName",
+    "Order": 100,
+    "Subcategories": [
+      {
+        "Key": "a013d76f-c980-898f-b853-4d95f0dbe53b",
+        "Value": "6d77d847-bc6c-460a-b9b3-c50295a3f301"
+      }
+    ],
+    "BlockKinds": []
+  }
+}

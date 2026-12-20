@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97",
+    "Game2": "4.1.1.97"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "82349f3c-8da4-8a9a-acc2-9a4d169402df",
+    "Name": "HaxVR_VRCockpitName",
+    "Description": "HaxVR_VRCockpitDescription",
+    "OrderingPriority": 1,
+    "BlockGroups": [
+      {
+        "Key": "c6fd0a0d-4f19-8131-87a5-b5e13cba43ee",
+        "Value": "062c90a1-2563-8c19-9a66-6c24cf318a64"
+      }
+    ]
+  }
+}

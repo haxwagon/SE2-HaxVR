@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97",
+    "Game2": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.ContentPipeline.Definitions.PartialDefinitionDiff",
+  "$Value": {
+    "BaseDefinition": "1ae3c415-6a46-4da0-8910-be46f36d6acf",
+    "PartialDefinitionKind": "Copy",
+    "Manipulator": {
+      "Guid": "a6bad023-0e8a-80b8-8b81-dd360a7a2583",
+      "UIData": {
+        "Name": "HaxVR_VRCockpitName"
+      },
+      "BlockKind": "82349f3c-8da4-8a9a-acc2-9a4d169402df"
+    },
+    "DefinitionType": "Game2:Keen.Game2.Simulation.WorldObjects.CubeBlocks.PowerableBlockDefinition",
+    "PriorityOverride": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$Bundles": {
+    "System.Runtime": "1.0.0.0",
+    "VRage": "4.1.1.97",
+    "Game2": "4.1.1.97"
+  },
+  "$Type": "VRage:Keen.VRage.Library.Localization.CultureInfoAssetDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "4de8e67d-1ef5-4ae5-a2ec-084f5d8419e2",
+    "CultureId": "f59b9226-51d4-4fe7-9479-dfd24c60a387",
+    "Resources": [
+      {
+        "Key": "065e39fc-6b0b-4ff9-996b-8450a95325de",
+        "Value": {
+          "ContentId": "HaxVRLabels",
+          "Asset": "{G}2e30ef0b-8849-435c-a659-87e5e869227f"
+        }
+      }
+    ]
+  }
+}
